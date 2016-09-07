@@ -4,12 +4,13 @@ This repository is Unity3D projects
 
 # Quick Start
 
-download latest releases zip
-unzip the zip file
-kill 3GlassesServer.exe from the Task Manager
-run 3GlassesCore/3GlassesServer.exe
-use Unity3D open this project
-Old SDK Upgrade
+1.  download latest releases zip
+2.  unzip the zip file
+3.  kill 3GlassesServer.exe from the Task Manager
+4.  run 3GlassesCore/3GlassesServer.exe
+5.  use Unity3D open this project
+
+# Old SDK Upgrade
 
 warning: file uuid change, prefab reference will damage
 
