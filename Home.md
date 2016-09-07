@@ -12,7 +12,7 @@ This repository is Unity3D projects
 
 # Old SDK Upgrade
 
-warning: file uuid change, prefab reference will damage
+1.  warning: file uuid change, prefab reference will damage
 
-remove old project Assets/ThreeGlasses directory
+2.  remove old project Assets/ThreeGlasses directory
 copy this project Assets/ThreeGlasses directory to old Assets directory
