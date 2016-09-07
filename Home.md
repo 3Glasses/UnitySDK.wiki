@@ -4,15 +4,14 @@ This repository is Unity3D projects
 
 # Quick Start
 
-1.  download latest releases zip
-2.  unzip the zip file
-3.  kill 3GlassesServer.exe from the Task Manager
-4.  run 3GlassesCore/3GlassesServer.exe
-5.  use Unity3D open this project
+1.  Download the zip file on the github project page.
+2.  Unzip the zip then place the files on your folder.
+3.  If you already setup vrshow client, find 3GlassesServer.exe in your windows task manager, then terminate it.
+4.  Run the SDK version of 3GlassesServer.exe which under the path: \3GlassesCore\3GalssesServer.exe.
+5.  Use Unity3D to open the project file in this SDK package folder.
 
 # Old SDK Upgrade
+**Warning: the new version SDK file's uuid has changed, this will cause prefab reference damage in your Unity.**
 
-1.  warning: file uuid change, prefab reference will damage
-
-2.  remove old project Assets/ThreeGlasses directory
-copy this project Assets/ThreeGlasses directory to old Assets directory
+1.  To solve this problem, remove all the old project files under 'Assets/ThreeGlasses' directory.
+2.  Copy the folder of 'Assets/ThreeGlasses' under SDK folder to your project folder.
